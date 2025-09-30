@@ -1,0 +1,30 @@
+# ------------------
+# Node / Backend
+# ------------------
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/.env
+backend/logs/
+backend/coverage/
+
+# ------------------
+# React / Frontend
+# ------------------
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.cache/
+
+# ------------------
+# Logs e OS
+# ------------------
+*.log
+*.DS_Store
+Thumbs.db
+
+# ------------------
+# Editor configs
+# ------------------
+.vscode/
+.idea/
